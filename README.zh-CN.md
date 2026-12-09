@@ -4,6 +4,8 @@
 
 # 具身智能：定义、澄清、判据与边界
 
+**余玉桂**（余玉桂战略研究室）
+
 [AGI 人本拟合论](https://github.com/yuyuguilab/practice-fitting-theory)系列第七篇。2024 至 2026 年间，“具身智能”从机器人学与认知科学的术语成为多国政策文件、产业宣传与学术综述共用的词。本文把该理论的概念工具延伸到这一术语：
 
 - **定义**——具身是系统与环境之间的关系属性：系统的行动通过物理因果改变环境状态，反馈来自物理测量，响应时延小于任务相关物理过程的特征时间。具身智能是“具身”与“智能”两个独立谓词的合取：不构成新的概念类型，而是能力概念在物理环境类上的受限情形。
@@ -37,6 +39,7 @@ tectonic paper_zh.tex   # 中文版
   title   = {Embodied Intelligence: Definition, Clarification, Criteria, and Boundaries},
   journal = {Zenodo},
   year    = {2026},
+  version = {v1.0.1},
   doi     = {10.5281/zenodo.24554632},
   url     = {https://doi.org/10.5281/zenodo.24554632}
 }

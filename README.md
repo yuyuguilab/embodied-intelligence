@@ -4,6 +4,8 @@
 
 # Embodied Intelligence: Definition, Clarification, Criteria, and Boundaries
 
+**Yugui Yu** (YYG Strategy Lab)
+
 Seventh paper of the [human-referential fitting theory](https://github.com/yuyuguilab/practice-fitting-theory) program. Between 2024 and 2026, "embodied intelligence" grew from a term in robotics and cognitive science into a word shared by policy documents, industry publicity, and academic surveys in many countries. The paper extends the program's conceptual toolkit to that term:
 
 - **Definition** — embodiment is a relational property of a system and an environment: the system's actions change the environment's state through physical causation, its feedback comes from physical measurement, and its response latency lies below the characteristic time of the task-relevant physical process. Embodied intelligence is the conjunction of two independent predicates, "embodied" and "intelligent": it constitutes no new concept type, but a restricted case of the capacity concept over physical environment classes.
@@ -22,7 +24,7 @@ tectonic paper_zh.tex   # Chinese edition
 
 Requires [tectonic](https://tectonic-typesetting.dev/). The first run downloads the CTAN bundle over the network (including the Fandol CJK fonts shared by both editions and the Harano Aji Mincho and UnBatang fonts used for the Japanese and Korean titles in the references); later builds work offline with `tectonic --only-cached`.
 
-## Editions
+## Contents
 
 - `paper.tex` / `paper.pdf` — English
 - `paper_zh.tex` / `paper_zh.pdf` — Chinese
@@ -37,6 +39,7 @@ Yugui Yu. *Embodied Intelligence: Definition, Clarification, Criteria, and Bound
   title   = {Embodied Intelligence: Definition, Clarification, Criteria, and Boundaries},
   journal = {Zenodo},
   year    = {2026},
+  version = {v1.0.1},
   doi     = {10.5281/zenodo.24554632},
   url     = {https://doi.org/10.5281/zenodo.24554632}
 }
