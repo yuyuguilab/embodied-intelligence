@@ -1,28 +1,42 @@
 {
-  "title": "Embodied Intelligence: Definition, Clarification, Criteria, and Boundaries（具身智能：定义、澄清、判据与边界）",
-  "version": "v1.0.1",
+  "title": "Embodied Intelligence: Definition, Clarification, Criteria, and Boundaries",
+  "version": "v1.1.0",
   "upload_type": "publication",
   "publication_type": "preprint",
-  "description": "<p>Seventh paper of the human-referential fitting theory program. Between 2024 and 2026, \"embodied intelligence\" grew from a term in robotics and cognitive science into a word shared by policy documents, industry publicity, and academic surveys in many countries, without acquiring a stable definition; its parallel English names, embodied AI and physical AI, are in the same case. This paper extends the conceptual toolkit of the human-referential fitting theory to that term. (1) Definition: embodiment is a relational property of a system and an environment. A system S is embodied relative to an environment E if and only if its actions change the state of E through physical causation and its feedback comes from physical measurement (the physical closed loop), and its response latency lies below the characteristic time of the task-relevant physical process in E (timing prescribed by the environment). Embodied intelligence is the conjunction of two independent predicates, \"embodied\" and \"intelligent\"; it constitutes no new concept type but a restricted case of the capacity concept over physical environment classes. (2) Clarification: censuses of the English- and Chinese-language definitional corpus show that the existing disagreements have three sources: one limb of the conjunction written into the definition, the environment class left undeclared, and the level of the word left undistinguished. The three illicit slides each reappear in this discourse, joined by a fourth specific to it: conjunction confusion. (3) Criteria: the two conditions yield four executable tests (the closed-loop test, the body-swap test, the rollback test, and the pause test), and the timing margin gives a quantitative reading of \"weak embodiment\". (4) Distinctions and evidence: embodied intelligence implies neither the machine mind nor the world model; the claim that embodied intelligence is the road to AGI holds as a capacity claim but is not a conceptual inference as a route claim; and evidence from policy, think-tank, and corporate texts shows that systems which are embodied but lack the capacity, and systems which have the capacity but are not embodied, are both given the name. Seven falsifiability clauses, an admission protocol for new cases, and a survival clause close the paper.</p>",
+  "description": "Between 2024 and 2026, “embodied intelligence” grew from a term in robotics and cognitive science into a word shared by policy documents, industry publicity, and academic surveys in many countries, without acquiring a stable definition; its parallel English names, embodied AI and physical AI, are in the same case. This paper extends the conceptual toolkit of the human-referential fitting theory to that term. (1) Definition: embodiment is a relational property of a system and an environment. A system S is embodied relative to an environment E if and only if its actions change the state of E through physical causation and its feedback comes from physical measurement (the physical closed loop), and its response latency lies below the characteristic time of the task-relevant physical process in E (timing prescribed by the environment). Embodied intelligence is the conjunction of two independent predicates, “embodied” and “intelligent”; it constitutes no new concept type but a restricted case of the capacity concept over physical environment classes. (2) Clarification: censuses of the English- and Chinese-language definitional corpus show that the existing disagreements have three sources: one limb of the conjunction written into the definition, the environment class left undeclared, and the level of the word left undistinguished. The three illicit slides each reappear in this discourse, joined by a fourth specific to it: conjunction confusion. (3) Criteria: the two conditions yield four executable tests (the closed-loop test, the body-swap test, the rollback test, and the pause test) and the timing margin gives a quantitative reading of “weak embodiment.” (4) Distinctions and evidence: embodied intelligence implies neither the machine mind nor the world model; the claim that embodied intelligence is the road to AGI holds as a capacity claim but is not a conceptual inference as a route claim; and evidence from policy, think-tank, and corporate texts shows that systems which are embodied but lack the capacity, and systems which have the capacity but are not embodied, are both given the name. Seven falsifiability clauses, an admission protocol for new cases, and a survival clause close the paper.",
   "creators": [
     {
-      "name": "Yugui Yu",
+      "name": "Yu, Yugui",
       "affiliation": "YYG Strategy Lab",
-      "orcid": "https://orcid.org/0009-0001-7217-4179"
+      "orcid": "0009-0001-7217-4179"
     }
   ],
   "keywords": [
     "embodied intelligence",
+    "embodied AI",
     "physical AI",
+    "embodiment",
+    "humanoid robots",
     "artificial general intelligence",
-    "human-referential theory",
-    "conceptual typology",
+    "AGI",
+    "machine mind",
+    "world models",
+    "intelligence definitions",
     "capacity concept",
-    "predicate attribution",
-    "conjunction",
+    "relational property",
+    "physical closed loop",
+    "conjunction confusion",
+    "human-referential fitting theory",
+    "conceptual typology",
+    "falsifiability",
     "具身智能",
+    "具身性",
     "物理人工智能",
-    "AGI 人本拟合论"
+    "人形机器人",
+    "通用人工智能",
+    "机器之心",
+    "世界模型",
+    "人本拟合论"
   ],
   "license": "cc-by-4.0",
   "language": "eng",
@@ -32,7 +46,69 @@
       "identifier": "https://github.com/yuyuguilab/embodied-intelligence",
       "relation": "isSupplementTo",
       "resource_type": "dataset"
+    },
+    {
+      "identifier": "10.5281/zenodo.23391808",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24096361",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23969047",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.24384106",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23488465",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "10.5281/zenodo.23355929",
+      "relation": "references",
+      "resource_type": "publication"
+    },
+    {
+      "identifier": "https://yuyuguilab.github.io/",
+      "relation": "references",
+      "resource_type": "publication"
     }
   ],
-  "notes": "Manuscript in English and Chinese editions (paper.pdf / paper_zh.pdf). Part of the human-referential fitting theory program; theory paper: doi:10.5281/zenodo.23391808."
+  "additional_descriptions": [
+    {
+      "description": "Manuscript in English and Chinese editions (paper.pdf / paper_zh.pdf), licensed CC BY 4.0; the two editions are parallel translations. Author contact: they4897@gmail.com. The paper is part of the human-referential fitting theory program (concept DOI 10.5281/zenodo.23391808). Seven falsifiability clauses, an admission protocol for new cases, and a survival clause are given in Section 7. The relation to the closest existing work (the physical-AI monograph of Zhang et al., 2026, and the taxonomy of Hellstrom et al., 2024) is stated in Sections 2.2 and 3.4 and in Section 4.5. Quotations from English-language sources are restored to the original wording.",
+      "type": {
+        "id": "notes"
+      }
+    },
+    {
+      "description": "“具身智能”在 2024 至 2026 年间从机器人学与认知科学的术语成为多国政策文件、产业宣传与学术综述共用的词，却一直没有稳定的定义；与之并行的英文名称 embodied AI 与 physical AI 同样如此。本文把 AGI 人本拟合论的概念工具延伸到这一术语上。（1）定义：具身是系统与环境之间的关系属性。系统相对环境具身，当且仅当它的行动通过物理因果改变环境状态、反馈来自物理测量（物理闭环），并且它的响应时延小于任务相关物理过程的特征时间（时限由环境规定）。具身智能是“具身”与“智能”两个独立谓词的合取；它不构成新的概念类型，而是能力概念在物理环境类上的受限情形。（2）澄清：英文与中文定义语料的普查表明，现有分歧有三个来源：合取的一支被写进定义，环境类未加声明，词的层级未加区分。三种非法滑动在该话语中各有对应形态，另有一种为该话语特有：合取混淆。 （3）判据：由两条条件推出四项可执行检测（闭环检测、换身检测、回滚检测、暂停检测），并以时限裕度给出“弱具身”的定量读法。（4）区别与实证：具身智能与机器之心、世界模型互不蕴含；“具身智能是通往通用人工智能的必由之路”作为能力主张可以成立，作为路线主张不是概念推论；政策、智库与企业文本中的用例显示，具身成立而能力不足、能力成立而具身不成立的系统都被冠以该名。文末给出七条证伪条款、面向新案例的准入协议与适存条款。",
+      "type": {
+        "id": "abstract"
+      },
+      "lang": {
+        "id": "zho"
+      }
+    }
+  ],
+  "additional_titles": [
+    {
+      "title": "具身智能：定义、澄清、判据与边界",
+      "lang": {
+        "id": "zho"
+      },
+      "type": {
+        "id": "translated-title"
+      }
+    }
+  ]
 }
